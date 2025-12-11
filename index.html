@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calme Climat</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+.lang { float:right; }
+.hidden { display:none; }
+</style>
+<script>
+function setLang(l){
+  document.getElementById('fr').classList.toggle('hidden', l!=='fr');
+  document.getElementById('en').classList.toggle('hidden', l!=='en');
+}
+</script>
+</head>
+<body>
+<div class="lang">
+<select onchange="setLang(this.value)">
+<option value="fr">Français</option>
+<option value="en">English</option>
+</select>
+</div>
+
+<div id="fr">
+<h1>Calme Climat</h1>
+<p>Bienvenue sur notre site d'information climatique.</p>
+</div>
+
+<div id="en" class="hidden">
+<h1>Calm Climate</h1>
+<p>Welcome to our climate information website.</p>
+</div>
+
+</body>
+</html>
